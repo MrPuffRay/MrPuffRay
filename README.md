@@ -13,7 +13,7 @@ I am currently seeking Summer 2027 internship opportunities in data science, ana
 
 Developed as part of a five-person team, this fictional outbreak simulation uses real U.S. city population data to explore how individual movement and interaction rules generate larger population patterns. I took primary responsibility for running the simulation and contributed to the broader project. The team used class-based modeling, GeoPandas, and animated maps to track outcomes over time.
 
-### College Major Salary Outcomes
+### [College Major Salary Outcomes](https://github.com/MrPuffRay/college-major-salary-analysis)
 **Python · pandas · Exploratory data analysis · Individual project**
 
 Analyzed salary data for 50 college majors and 320 schools across five U.S. regions. I cleaned and transformed salary data, compared starting and mid-career earnings, calculated percentage growth, and visualized differences across majors and regions. The analysis describes observed patterns rather than causal effects.
